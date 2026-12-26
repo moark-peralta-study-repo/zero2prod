@@ -61,10 +61,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Install Mold
+      - name: Install Clang and Mold
         run: |
           apt-get update
-          apt-get install -y mold
+          apt-get install -y clang mold
 
       - name: Generate code coverage
         run: cargo tarpaulin --verbose --workspace
