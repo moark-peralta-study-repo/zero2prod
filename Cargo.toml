@@ -12,6 +12,20 @@ name = "zero2prod"
 
 [dependencies]
 actix-web = "4.25.0"
+config = "0.15.27"
 reqwest = "0.13.5"
 serde = { version = "1.0.230", features = ["derive"] }
 tokio = {version = "1.55.0", features = ["macros", "rt-multi-thread"]}
+
+[dependencies.sqlx]
+version = "0.9.1"
+default-features = false
+features = [
+  "runtime-tokio",
+  "tls-rustls-ring-webpki",
+  "macros",
+  "postgres",
+  "uuid",
+  "chrono",
+  "migrate"
+]
