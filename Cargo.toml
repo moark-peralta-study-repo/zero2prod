@@ -11,6 +11,8 @@ path = "src/main.rs"
 name = "zero2prod"
 
 [dependencies]
+uuid = { version = "1.30.0", features = ["v4"]}
+chrono = "0.4.46"
 actix-web = "4.25.0"
 config = "0.15.27"
 reqwest = "0.13.5"
