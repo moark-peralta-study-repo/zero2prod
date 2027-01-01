@@ -1,6 +1,6 @@
 use actix_web::{HttpResponse, web};
-use chrono::Utc;
 use sqlx::PgPool;
+use time::OffsetDateTime;
 use uuid::Uuid;
 
 #[derive(serde::Deserialize)]
@@ -41,7 +41,7 @@ VALUES ($1, $2, $3, $4)
         Uuid::new_v4(),
         form.email,
         form.name,
-        Utc::now()
+        OffsetDateTime::now_utc()
     )
     .execute(pool)
     .await
