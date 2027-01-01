@@ -23,6 +23,8 @@ serde = { version = "1.0.230", features = ["derive"] }
 tokio = {version = "1.55.0", features = ["macros", "rt-multi-thread"]}
 tracing = { version = "0.1.45", features = ["log"] }
 tracing-log = "0.2.0"
+secrecy = { version = "0.10.3", features = ["serde"] }
+tracing-actix-web = "0.7.26"
 
 [dependencies.sqlx]
 version = "0.9.1"
